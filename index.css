@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(228, 228, 243);
+    color :brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, ;
+    padding: 20px;
+    margin: 100px;
+}
+.container{
+    border: 2px solid brown;
+    width: 500px;
+    height:300px;
+    padding:10px 10px 10px;
+    margin: 20px;
+}
+.container input{
+    width:200px;
+    height:30px;
+    text-align: center;
+    border-radius: 100px;
+    border:2px solid brown;
+    background-color:white;
+    box-shadow: 10px 10px 10px grey;
+    font-weight: 10;
+    font-style: oblique;
+    font-size: small;
+}
+.container input:hover{
+    box-shadow: 10px 10px 10px rgb(90, 89, 89);
+    background-color:lavenderblush; 
+}
+.container label{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: large;
+}
+.container label:hover{
+    text-shadow: 2px 2px 2px brown;
+}
+.container button{
+    width:100px;
+    height:30px;
+    border-radius:10px;
+    background-color: rgb(168, 168, 168);
+}
+.container button:hover{
+    box-shadow: 5px 5px 5px rgb(48, 46, 46);
+    background-color: lavenderblush;
+}
